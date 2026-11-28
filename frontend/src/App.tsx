@@ -1,7 +1,5 @@
 import { lazy, Suspense } from 'react';
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
-import './styles.css';
-import './theme.css';
 
 const LandingPage = lazy(() => import('./pages/LandingPage'));
 const WorkspacePage = lazy(() => import('./pages/WorkspacePage'));
