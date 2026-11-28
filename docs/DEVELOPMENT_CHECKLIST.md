@@ -17,6 +17,7 @@ Updated 28 November 2026. Items marked verified reflect a local build, static re
 - [x] Build frontend successfully with `npm.cmd run build -w frontend` after the timer and date-chip changes.
 - [ ] Complete end-to-end browser review across authenticated and guest states.
 - [x] Add browsable saved explanation/debug history in the interface.
+- [x] Refresh the landing page and signed-in workspace with the Evergreen Studio palette: ivory surfaces, forest text, jade actions, and citrus highlights.
 - [x] Prevent repeated saved coding challenges and quiz questions; refuse generation if AI repeats recent content.
 - [x] Track code-practice problem IDs per user and language; offer each curated problem once, then show an exhausted state instead of recycling.
 
@@ -59,6 +60,7 @@ Updated 28 November 2026. Items marked verified reflect a local build, static re
 ## Phase 7 — Quality
 
 - [x] Frontend and backend TypeScript production builds pass locally.
+- [x] Rebuild after the Evergreen Studio theme refresh; no oversized-chunk warning.
 - [x] Backend smoke tests compile and pass locally with `npm.cmd test -w backend`.
 - [x] Lazy-load landing, workspace, and auth callback routes; split the initial JavaScript bundle from ~515 kB to ~185 kB and eliminate the Vite chunk-size warning.
 - [ ] Add focused automated tests for route validation, grading, ownership, and timer logic.
