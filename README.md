@@ -38,9 +38,9 @@ Copy the frontend and backend example environment files to local `.env` files wh
 
 The repository is configured for a root-level Vercel project (`vercel.json`) and a Render web service (`render.yaml`). Deploy after the Supabase project and provider credentials are ready.
 
-### 1. Push the project to GitHub
+### 1. Confirm the GitHub repository
 
-Create a private GitHub repository, then use GitHub's commands for an existing project from the project root. Before pushing, confirm `.env` files are not staged. The repository `.gitignore` excludes them; never commit `backend/.env` or frontend `.env.local`.
+The source is published on [GitHub](https://github.com/arkajyoti1452/CodeMentor-AI) on the `main` branch. Connect this repository to Render and Vercel in the steps below. Local environment files are excluded by `.gitignore`; never commit `backend/.env` or `frontend/.env.local`.
 
 ### 2. Deploy the backend to Render
 
@@ -71,6 +71,7 @@ Create a private GitHub repository, then use GitHub's commands for an existing p
 Test signup, login, password recovery, explain/debug AI, challenge and quiz generation/submission, code practice, profile/avatar persistence, and progress refresh. Check the Render health endpoint and browser console. Record deployment URLs only after these checks pass.
 
 Render's Blueprint uses the standard Node web-service build/start commands and `/api/health` health check. Vercel rewrites application routes to `index.html` for React Router. See [Render Blueprint configuration](https://render.com/docs/blueprint-spec) and [Vercel `vercel.json` rewrites](https://vercel.com/docs/project-configuration/vercel-json).
+
 ## Gemini setup
 
 The backend supports Gemini's native `generateContent` REST API and an OpenAI-compatible provider mode. For the current Gemini configuration:
