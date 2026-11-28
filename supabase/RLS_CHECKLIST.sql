@@ -1,0 +1,10 @@
+﻿-- CodeMentor AI: RLS regression checklist
+-- Run each query after applying migrations while signed in as test users A and B.
+-- 1. A can read/update only profile A; profile B is invisible and updates affect zero rows.
+-- 2. A can select/insert only records where user_id = auth.uid() in activity tables.
+-- 3. A cannot access B's challenges, explanations, debugging sessions, quizzes or attempts.
+-- 4. A can read quiz question content only for quizzes owned by A.
+-- 5. A cannot insert/update/delete quiz_questions or quiz_attempts from the browser role.
+-- 6. A cannot insert/update user_progress or user_achievements from the browser role.
+-- 7. Authenticated users can read achievement definitions; anonymous users cannot read private tables.
+-- Note: execute this checklist against a configured project; it has not been run here.
